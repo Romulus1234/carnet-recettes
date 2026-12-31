@@ -1,4 +1,4 @@
-# Recette de l'Amiwo
+# Recette de l'Atassi
 
 ## Ingrédients
 
