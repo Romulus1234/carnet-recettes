@@ -5,3 +5,8 @@ Bienvenue dans mon carnet de recettes !
 ## À propos
 
 Ce dépôt contient plusieurs recettes traditionnelles béninoises.
+
+
+## Organisation
+
+Les recettes sont classées par catégorie.
