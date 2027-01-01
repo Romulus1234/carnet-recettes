@@ -10,3 +10,4 @@ Chauffer l'eau puis procéder à la préparation proprement dite
 - 50 min
 
 Recette traditionnelle du Bénin.
+L'akassa accompagne plusieurs sauces traditionnelles.
