@@ -10,3 +10,4 @@
 
 ## Préparation
 Préparer la sauce, puis cuire la farine de maïs progressivement.
+Le amiwo se prépare avec de la farine de maïs.
