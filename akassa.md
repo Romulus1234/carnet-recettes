@@ -11,3 +11,4 @@ Chauffer l'eau puis procéder à la préparation proprement dite
 
 Recette traditionnelle du Bénin.
 J'aime ce plat
+L'akassa accompagne plusieurs sauces traditionnelles.
