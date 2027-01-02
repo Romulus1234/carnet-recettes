@@ -9,4 +9,4 @@ Ce dépôt contient plusieurs recettes traditionnelles béninoises.
 
 ## Organisation
 
-Les recettes sont classées par catégorie.
+Les recettes sont organisées par type de plat.
