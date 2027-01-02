@@ -13,4 +13,5 @@ Préparer la sauce, puis cuire la farine de maïs progressivement.
 Le amiwo se prépare avec de la farine de maïs.
 
 ## Temps de cuisson
-- Environ 20 à 30 minutes
+- Préparation de la sauce : environ 10 à 15 minutes
+- Cuisson de la pâte d'amiwo : environ 20 à 30 minutes
