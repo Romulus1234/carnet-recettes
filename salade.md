@@ -10,3 +10,7 @@
 
 #Preparation
  épulchez les ingrédients lé nécésitant, couper les ingrédients, fait cuire certains et fais le mélange
+
+## Temps de préparation
+- Environ 15 à 20 minutes
+- Aucune cuisson obligatoire
